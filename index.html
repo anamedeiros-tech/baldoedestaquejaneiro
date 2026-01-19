@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PPL Baldo & Destaque - Plano de Ação</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        
+        :root {
+            --baldo-orange: #f97316;
+            --baldo-black: #000000;
+        }
+
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            background-color: #000000; 
+            color: #e2e8f0;
+            margin: 0;
+            padding: 0;
+        }
+
+        .dark-card {
+            background-color: #111111;
+            border: 1px solid #222222;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+        }
+
+        .checkbox-custom:checked + label {
+            text-decoration: line-through;
+            color: #64748b;
+        }
+
+        .status-badge {
+            font-size: 0.65rem;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        .pulse-border {
+            border: 2px solid var(--baldo-orange);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(249, 115, 22, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0); }
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #000; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--baldo-orange); }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col border-t-4 border-orange-600">
+
+    <!-- Navegação Superior -->
+    <nav class="bg-black border-b border-zinc-800 px-6 py-5">
+        <div class="max-w-5xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div>
+                    <span class="font-extrabold text-2xl tracking-tighter text-white uppercase italic">Baldo <span class="text-orange-600">&</span> Destaque</span>
+                    <p class="text-[10px] font-bold text-zinc-500 tracking-[0.3em] -mt-1 uppercase">Multimarcas</p>
+                </div>
+            </div>
+            <div class="text-[10px] font-black text-orange-500 uppercase tracking-[0.2em] border border-orange-500/30 px-3 py-1 rounded">
+                Estratégia G30
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow max-w-5xl mx-auto w-full px-4 py-8">
+        
+        <!-- DESTAQUE MÁXIMO: Pit Stop G30 Pro -->
+        <div class="mb-8 bg-zinc-900 border border-orange-500/50 rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between gap-6 pulse-border">
+            <div class="flex items-center gap-5">
+                <div class="bg-orange-600 p-4 rounded-xl text-white shadow-lg shadow-orange-900/20">
+                    <i class="fas fa-play text-2xl"></i>
+                </div>
+                <div>
+                    <p class="text-[10px] font-black text-orange-500 uppercase tracking-[0.2em]">Treinamento Intensivo Virtual</p>
+                    <h2 class="text-2xl font-black text-white uppercase tracking-tighter italic">Pit Stop G30 Pro</h2>
+                    <p class="text-zinc-400 text-sm font-medium italic">Foco: Integração do Lucas e Performance da Equipe</p>
+                </div>
+            </div>
+            <div class="text-center sm:text-right bg-black/40 px-6 py-3 rounded-xl border border-zinc-800">
+                <p class="text-xl font-black text-orange-500 uppercase tracking-tighter italic">27 e 28 de Janeiro</p>
+                <p class="text-[10px] text-zinc-500 uppercase tracking-widest font-bold">Horário: 18h30 às 21h (Pós-Comercial)</p>
+            </div>
+        </div>
+
+        <header class="mb-10 text-center">
+            <h1 class="text-3xl font-extrabold text-white tracking-tight mb-2 uppercase italic">PPL Baldo & Destaque</h1>
+            <p class="text-zinc-400 font-medium italic">Gestão de Leads e Excelência Operacional</p>
+        </header>
+
+        <!-- Métricas -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-8">
+            <div class="dark-card p-5 rounded-2xl flex flex-col items-center border-l-4 border-l-orange-500">
+                <p class="text-[10px] font-bold text-zinc-500 uppercase tracking-widest mb-2 text-center">Vendas Jan (Até 19/01)</p>
+                <div class="flex items-baseline gap-2">
+                    <span class="text-3xl font-black text-white">24</span>
+                </div>
+                <p class="text-[10px] text-zinc-600 mt-1 uppercase font-bold italic">Baldo (16) | Destaque (08)</p>
+            </div>
+            <div class="dark-card p-5 rounded-2xl flex flex-col items-center border-l-4 border-l-orange-500">
+                <p class="text-[10px] font-bold text-zinc-500 uppercase tracking-widest mb-2">Gargalo</p>
+                <div class="flex items-baseline gap-2 text-center">
+                    <span class="text-xl font-black text-white">Conversão de Leads</span>
+                </div>
+            </div>
+            <div class="dark-card p-5 rounded-2xl flex flex-col items-center">
+                <p class="text-[10px] font-bold text-zinc-500 uppercase tracking-widest mb-2">Marketing</p>
+                <div class="flex items-baseline gap-2">
+                    <span class="text-3xl font-black text-rose-500 italic">5.0</span>
+                </div>
+            </div>
+            <div class="dark-card p-5 rounded-2xl flex flex-col items-center">
+                <p class="text-[10px] font-bold text-zinc-500 uppercase tracking-widest mb-2">Comercial</p>
+                <div class="flex items-baseline gap-2">
+                    <span class="text-3xl font-black text-emerald-500 italic">8.7</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Plano de Ação -->
+        <div class="dark-card rounded-2xl overflow-hidden border border-zinc-800">
+            <div class="p-6 border-b border-zinc-800 bg-zinc-900/50 flex items-center justify-between">
+                <h2 class="text-xl font-black text-white flex items-center gap-3 uppercase tracking-tight italic">
+                    <i class="fas fa-rocket text-orange-500"></i> Plano de Ação
+                </h2>
+            </div>
+            
+            <div class="p-4 space-y-3">
+                
+                <!-- Treino Pré-atendimento -->
+                <div class="group flex items-center gap-4 p-4 rounded-xl hover:bg-zinc-800/50 transition-all border border-transparent hover:border-zinc-800 border-orange-500/20 bg-orange-500/5">
+                    <input type="checkbox" id="t_treino" class="checkbox-custom w-6 h-6 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500 cursor-pointer">
+                    <label for="t_treino" class="flex-1 cursor-pointer">
+                        <span class="block text-orange-500 font-bold uppercase text-xs tracking-widest italic">Treinamento de Pré-atendimento (23/01 às 14h)</span>
+                        <span class="text-zinc-100 text-sm font-semibold italic block">Foco em qualificação e script de contato para elevar conversão.</span>
+                        <span class="text-zinc-400 text-[11px] mt-1 block leading-relaxed font-medium italic">Obs: Paulo acompanhará o desempenho e se estão colocando em prática os pontos indicados.</span>
+                    </label>
+                    <span class="status-badge bg-orange-600 text-white border border-orange-500">AGENDADO</span>
+                </div>
+
+                <!-- Feedback de Desempenho (Novo Item de acompanhamento) -->
+                <div class="group flex items-center gap-4 p-4 rounded-xl hover:bg-zinc-800/50 transition-all border border-transparent hover:border-zinc-800 border-emerald-500/20 bg-emerald-500/5">
+                    <input type="checkbox" id="t_feedback" class="checkbox-custom w-6 h-6 rounded border-zinc-700 bg-zinc-900 text-emerald-600 focus:ring-emerald-500 cursor-pointer">
+                    <label for="t_feedback" class="flex-1 cursor-pointer">
+                        <span class="block text-emerald-500 font-bold uppercase text-xs tracking-widest italic">Retorno com Feedback do Desempenho (29/01)</span>
+                        <span class="text-zinc-100 text-sm font-semibold italic block">Paulo reportará a evolução e a aplicação prática do treinamento.</span>
+                    </label>
+                    <span class="status-badge bg-emerald-600 text-white border border-emerald-500 font-bold">Acompanhamento</span>
+                </div>
+
+                <!-- Planejamento de Live -->
+                <div class="group flex items-center gap-4 p-4 rounded-xl hover:bg-zinc-800/50 transition-all border border-transparent hover:border-zinc-800">
+                    <input type="checkbox" id="t_live" class="checkbox-custom w-6 h-6 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500 cursor-pointer">
+                    <label for="t_live" class="flex-1 cursor-pointer">
+                        <span class="block text-zinc-100 font-bold group-hover:text-orange-500 transition-colors uppercase text-xs tracking-widest italic">Estratégia de Live de Vendas</span>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-4 mt-2">
+                            <ul class="text-[11px] text-zinc-500 list-disc pl-4 space-y-1 italic">
+                                <li>Ligar para clientes "em cima do muro" e convidar (mostrar o modelo interessado).</li>
+                                <li>Divulgar nos stories 4 dias antes e no dia do início.</li>
+                                <li>Gravar live para gerar cortes e usar como divulgação no Instagram.</li>
+                            </ul>
+                            <ul class="text-[11px] text-zinc-500 list-disc pl-4 space-y-1 italic">
+                                <li>Registrar quem entrou; Pós-live: contato com quem não comprou.</li>
+                                <li>Venda da live: gravar prova social imediatamente.</li>
+                            </ul>
+                        </div>
+                    </label>
+                    <span class="status-badge bg-zinc-800 text-zinc-400">ESTRATÉGICO</span>
+                </div>
+
+                <!-- Feed Diário -->
+                <div class="group flex items-center gap-4 p-4 rounded-xl hover:bg-zinc-800/50 transition-all border border-transparent hover:border-zinc-800">
+                    <input type="checkbox" id="t_feed" class="checkbox-custom w-6 h-6 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500 cursor-pointer">
+                    <label for="t_feed" class="flex-1 cursor-pointer">
+                        <span class="block text-orange-500 font-bold uppercase text-xs tracking-widest italic">Meta de Feed Diário (1 Conteúdo/Dia)</span>
+                        <span class="text-zinc-100 text-sm font-semibold italic">Variar entre: vídeo de vendas, prova social, conteúdo de alto valor e carrossel.</span>
+                    </label>
+                    <span class="status-badge bg-zinc-800 text-zinc-400">MARKETING</span>
+                </div>
+
+                <!-- Gideão AI -->
+                <div class="group flex items-center gap-4 p-4 rounded-xl hover:bg-zinc-800/50 transition-all border border-transparent hover:border-zinc-800">
+                    <input type="checkbox" id="t_gideao" class="checkbox-custom w-6 h-6 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500 cursor-pointer">
+                    <label for="t_gideao" class="flex-1 cursor-pointer">
+                        <span class="block text-zinc-100 font-bold group-hover:text-orange-500 transition-colors uppercase text-xs tracking-widest italic">Otimizar contato via Gideão AI</span>
+                        <span class="text-zinc-500 text-sm italic">Intensificar uso para otimizar o primeiro contato e qualificação dos leads.</span>
+                    </label>
+                    <span class="status-badge bg-zinc-800 text-zinc-400">TECNOLOGIA</span>
+                </div>
+
+                <!-- Cadastro Lucas -->
+                <div class="group flex items-center gap-4 p-4 rounded-xl hover:bg-zinc-800/50 transition-all border border-transparent hover:border-zinc-800">
+                    <input type="checkbox" id="t_lucas" class="checkbox-custom w-6 h-6 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500 cursor-pointer">
+                    <label for="t_lucas" class="flex-1 cursor-pointer">
+                        <span class="block text-zinc-100 font-bold group-hover:text-orange-500 transition-colors uppercase text-xs tracking-widest italic">Integração Vendedor - Lucas</span>
+                        <span class="text-zinc-500 text-sm italic">Enviar e-mail para cadastro na plataforma da G30.</span>
+                    </label>
+                    <span class="status-badge bg-zinc-800 text-zinc-400">OPERACIONAL</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Alocação de Foco -->
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-2xl">
+                <div class="flex items-center gap-3 mb-2">
+                    <div class="w-8 h-8 rounded-full bg-orange-600 flex items-center justify-center font-bold text-xs shadow-lg shadow-orange-900/20">PB</div>
+                    <p class="text-xs font-bold text-white uppercase italic">Paulo Baldo: Liderança</p>
+                </div>
+                <p class="text-[10px] text-zinc-500 leading-relaxed uppercase">Foco na constância da equipe de marketing e na gestão estratégica da unidade para elevar conversão.</p>
+            </div>
+            <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-2xl">
+                <div class="flex items-center gap-3 mb-2">
+                    <div class="w-8 h-8 rounded-full bg-zinc-700 flex items-center justify-center font-bold text-xs">LV</div>
+                    <p class="text-xs font-bold text-white uppercase italic">Lucas, Gregory & Dayane: Equipe Comercial</p>
+                </div>
+                <p class="text-[10px] text-zinc-500 leading-relaxed uppercase">Responsáveis pela "humanização" das redes sociais e pela conversão ativa de leads.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="mt-auto text-center text-zinc-600 text-[10px] py-8 uppercase tracking-[0.2em]">
+        <p>Dashboard de Performance Comercial | Baldo & Destaque Multimarcas</p>
+    </footer>
+
+</body>
+</html>
